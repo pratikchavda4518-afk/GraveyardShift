@@ -844,12 +844,6 @@ def get_activity():
 # RUN APP
 # ===========================
 
-import os
-@app.route("/")
-def home():
-    return jsonify({
-        "message": "Graveyard Management System API is running!"
-    })
 
 if __name__ == "__main__":
 
