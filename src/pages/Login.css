@@ -1,0 +1,799 @@
+/* ===============================
+   GLOBAL
+================================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+
+body{
+    overflow-x:hidden;
+    overflow-y:auto;
+
+    background:#000;
+}
+
+
+
+
+
+/* ===============================
+   MAIN LOGIN
+================================ */
+
+.login{
+
+    width:100%;
+    height:100vh;
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+
+
+/* ===============================
+   DARK OVERLAY
+================================ */
+
+.overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    linear-gradient(
+
+        to bottom,
+
+        rgba(0,0,0,.25),
+
+        rgba(0,0,0,.75)
+
+    );
+
+
+    z-index:1;
+
+}
+
+
+
+/* ===============================
+   FOG
+================================ */
+
+
+.fog{
+
+    position:absolute;
+
+    left:-50%;
+
+    width:200%;
+
+    height:180px;
+
+
+    background:
+
+    rgba(255,255,255,.06);
+
+
+    filter:blur(40px);
+
+
+    z-index:2;
+
+}
+
+
+.fog1{
+
+    bottom:90px;
+
+    animation:fogMove1 35s infinite linear;
+
+}
+
+
+
+.fog2{
+
+    bottom:20px;
+
+    opacity:.5;
+
+    animation:fogMove2 45s infinite linear;
+
+}
+
+
+
+@keyframes fogMove1{
+
+from{
+
+transform:translateX(-20%);
+
+}
+
+to{
+
+transform:translateX(20%);
+
+}
+
+}
+
+
+
+@keyframes fogMove2{
+
+from{
+
+transform:translateX(20%);
+
+}
+
+to{
+
+transform:translateX(-20%);
+
+}
+
+}
+
+
+
+/* ===============================
+   LIGHTNING
+================================ */
+
+
+.lightning{
+
+    position:absolute;
+
+    inset:0;
+
+    background:white;
+
+    opacity:0;
+
+    z-index:3;
+
+    animation:flash 12s infinite;
+
+}
+
+
+
+@keyframes flash{
+
+
+0%,94%,100%{
+
+opacity:0;
+
+}
+
+
+95%{
+
+opacity:.2;
+
+}
+
+
+96%{
+
+opacity:.5;
+
+}
+
+
+97%{
+
+opacity:0;
+
+}
+
+
+}
+
+
+
+
+/* ===============================
+   LOGIN CARD GLASS
+================================ */
+
+
+.login-card{
+
+
+    width:430px;
+
+    padding:45px;
+
+
+    position:relative;
+
+    z-index:10;
+
+
+    border-radius:25px;
+
+
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    rgba(255,255,255,.15),
+
+    rgba(255,255,255,.04)
+
+    );
+
+
+
+    backdrop-filter:blur(20px);
+
+    -webkit-backdrop-filter:blur(20px);
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.25);
+
+
+
+    box-shadow:
+
+
+    0 30px 80px rgba(0,0,0,.9),
+
+
+    inset 0 0 40px rgba(255,255,255,.05);
+
+
+
+    overflow:hidden;
+
+
+}
+
+
+
+
+/* glass shine */
+
+
+.login-card::before{
+
+
+content:"";
+
+position:absolute;
+
+
+top:0;
+
+left:-120%;
+
+
+width:70%;
+
+height:100%;
+
+
+
+background:
+
+linear-gradient(
+
+120deg,
+
+transparent,
+
+rgba(255,255,255,.25),
+
+transparent
+
+);
+
+
+
+transform:skewX(-25deg);
+
+
+animation:glassMove 6s infinite;
+
+
+}
+
+
+
+@keyframes glassMove{
+
+
+0%{
+
+left:-120%;
+
+}
+
+
+40%,100%{
+
+left:150%;
+
+}
+
+
+}
+
+
+
+
+
+/* ===============================
+   LOGO
+================================ */
+
+
+.logo{
+
+    text-align:center;
+
+    font-size:60px;
+
+    margin-bottom:15px;
+
+    filter:
+
+    drop-shadow(0 0 20px #3da5ff);
+
+
+}
+
+
+
+
+/* ===============================
+   TITLE
+================================ */
+
+
+.login-card h1{
+
+
+    text-align:center;
+
+    color:white;
+
+    font-size:38px;
+
+    letter-spacing:2px;
+
+
+}
+
+
+
+.login-card h1 span{
+
+
+    color:#5ca9ff;
+
+
+}
+
+
+
+
+.subtitle{
+
+
+    text-align:center;
+
+    color:#d4d9e5;
+
+    margin:15px 0 30px;
+
+
+}
+
+
+
+
+/* ===============================
+   INPUT
+================================ */
+
+
+.input-box{
+
+
+    width:100%;
+
+
+    padding:16px;
+
+
+    margin-bottom:18px;
+
+
+
+    border-radius:14px;
+
+
+    border:
+
+    1px solid rgba(255,255,255,.25);
+
+
+
+    background:
+
+    rgba(255,255,255,.08);
+
+
+
+    color:white;
+
+
+    font-size:16px;
+
+
+
+    outline:none;
+
+
+}
+
+
+
+.input-box::placeholder{
+
+    color:#ddd;
+
+}
+
+
+
+
+.input-box:focus{
+
+
+    border-color:#4da3ff;
+
+
+    box-shadow:
+
+    0 0 20px rgba(0,140,255,.6);
+
+
+}
+
+
+
+
+
+/* ===============================
+   BUTTON
+================================ */
+
+
+.login-btn{
+
+
+    width:100%;
+
+
+    padding:16px;
+
+
+    border:none;
+
+
+    border-radius:14px;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    #008cff,
+
+    #0048ff
+
+    );
+
+
+
+    color:white;
+
+
+    font-size:18px;
+
+
+    font-weight:700;
+
+
+
+    cursor:pointer;
+
+
+
+    transition:.3s;
+
+
+
+}
+
+
+
+.login-btn:hover{
+
+
+    transform:translateY(-3px);
+
+
+
+    box-shadow:
+
+    0 0 35px #008cff;
+
+
+}
+
+
+
+
+
+/* ===============================
+   STATUS
+================================ */
+
+
+.status{
+
+
+    margin-top:20px;
+
+
+    text-align:center;
+
+
+    color:#63ff9b;
+
+
+    font-size:13px;
+
+
+    letter-spacing:2px;
+
+
+}
+
+
+
+
+
+/* ===============================
+   LOGIN TRANSITION
+================================ */
+
+
+.login-transition{
+
+
+    position:absolute;
+
+
+    inset:0;
+
+
+    z-index:50;
+
+
+    background:
+
+    rgba(0,0,0,.9);
+
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+
+    animation:fade .5s;
+
+
+}
+
+
+
+@keyframes fade{
+
+
+from{
+
+opacity:0;
+
+}
+
+
+to{
+
+opacity:1;
+
+}
+
+
+}
+
+
+
+.loading-text{
+
+
+    text-align:center;
+
+    color:white;
+
+    font-family:monospace;
+
+}
+
+
+
+.loading-text h2{
+
+
+    color:#5ca9ff;
+
+    font-size:32px;
+
+    letter-spacing:4px;
+
+
+}
+
+
+
+
+.loading-text p{
+
+
+    margin-top:15px;
+
+    color:#aaa;
+
+
+}
+
+
+
+.loader{
+
+
+    width:60px;
+
+    height:60px;
+
+    margin:30px auto;
+
+
+
+    border-radius:50%;
+
+
+    border:
+
+    4px solid rgba(255,255,255,.2);
+
+
+
+    border-top:
+
+    4px solid #4da3ff;
+
+
+
+    animation:
+
+    spin 1s linear infinite;
+
+
+}
+
+
+
+@keyframes spin{
+
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+
+
+
+.scan-line{
+
+
+    position:absolute;
+
+
+    width:100%;
+
+    height:3px;
+
+
+    background:#00aaff;
+
+
+    top:0;
+
+
+    animation:scan 2s infinite linear;
+
+
+}
+
+
+
+@keyframes scan{
+
+
+from{
+
+top:0;
+
+}
+
+
+to{
+
+top:100%;
+
+}
+
+
+}

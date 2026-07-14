@@ -1,0 +1,280 @@
+/* ===============================
+   CCTV OVERLAY
+==================================*/
+
+.cctv-overlay{
+
+    position:absolute;
+    inset:0;
+
+    z-index:8;
+
+    pointer-events:none;
+
+    color:#fff;
+
+    font-family:"Courier New",monospace;
+
+    letter-spacing:2px;
+
+    text-shadow:0 0 8px #000;
+
+}
+
+
+/* ===============================
+   CAMERA INFO
+==================================*/
+
+.camera-info{
+
+    position:absolute;
+
+    top:25px;
+    left:30px;
+
+    line-height:30px;
+
+    font-size:15px;
+
+}
+
+.camera-info h3{
+
+    margin:0;
+    font-size:18px;
+    color:#00ff99;
+
+}
+
+.camera-info p{
+
+    margin:2px 0;
+
+}
+
+
+/* ===============================
+   LIVE
+==================================*/
+
+.live{
+
+    color:#00ff44;
+
+    font-weight:bold;
+
+}
+
+
+/* ===============================
+   REC
+==================================*/
+
+.rec{
+
+    color:#ff2020;
+
+    font-weight:bold;
+
+}
+
+.rec span{
+
+    display:inline-block;
+
+    width:12px;
+    height:12px;
+
+    background:red;
+
+    border-radius:50%;
+
+    margin-right:8px;
+
+    box-shadow:
+    0 0 10px red,
+    0 0 20px red;
+
+    animation:blink 1s infinite;
+
+}
+
+@keyframes blink{
+
+    50%{
+
+        opacity:.1;
+
+    }
+
+}
+
+
+/* ===============================
+   DATE TIME
+==================================*/
+
+.camera-time{
+
+    position:absolute;
+
+    top:30px;
+    right:30px;
+
+    text-align:right;
+
+    font-size:15px;
+
+}
+
+
+/* ===============================
+   BOTTOM STATUS
+==================================*/
+
+.security-status{
+
+    position:absolute;
+
+    bottom:30px;
+    left:30px;
+
+    color:#5cff8d;
+
+    font-weight:bold;
+
+    text-shadow:
+    0 0 12px #00ff66;
+
+}
+
+
+/* ===============================
+   CAMERA NUMBER
+==================================*/
+
+.camera-id{
+
+    position:absolute;
+
+    bottom:30px;
+    right:30px;
+
+    font-size:18px;
+
+    color:#00ffff;
+
+}
+
+
+/* ===============================
+   CCTV CORNERS
+==================================*/
+
+.cctv-overlay::before,
+.cctv-overlay::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:80px;
+    height:80px;
+
+}
+
+.cctv-overlay::before{
+
+    top:20px;
+    left:20px;
+
+    border-top:3px solid white;
+    border-left:3px solid white;
+
+}
+
+.cctv-overlay::after{
+
+    bottom:20px;
+    right:20px;
+
+    border-bottom:3px solid white;
+    border-right:3px solid white;
+
+}
+
+
+/* ===============================
+   SCAN LINE
+==================================*/
+
+.scan-line{
+
+    position:absolute;
+
+    top:-100%;
+
+    left:0;
+
+    width:100%;
+    height:6px;
+
+    background:rgba(255,255,255,.12);
+
+    animation:scan 5s linear infinite;
+
+    z-index:7;
+
+}
+
+@keyframes scan{
+
+    from{
+
+        top:-10%;
+
+    }
+
+    to{
+
+        top:110%;
+
+    }
+
+}
+
+
+/* ===============================
+   OLD CCTV EFFECT
+==================================*/
+
+.camera-screen::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+
+    repeating-linear-gradient(
+
+    to bottom,
+
+    rgba(255,255,255,.03) 0px,
+
+    rgba(255,255,255,.03) 2px,
+
+    transparent 3px,
+
+    transparent 5px
+
+    );
+
+    mix-blend-mode:overlay;
+
+    pointer-events:none;
+
+}

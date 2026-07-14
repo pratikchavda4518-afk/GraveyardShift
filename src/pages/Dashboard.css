@@ -1,0 +1,530 @@
+html,
+body,
+#root {
+
+    min-height:100%;
+    height:auto;
+
+    overflow-x:hidden;
+    overflow-y:auto;
+
+}
+
+
+/* ===========================
+   DASHBOARD LAYOUT
+=========================== */
+
+
+.dashboard-layout{
+
+    display:flex;
+
+    min-height:100vh;
+
+    height:auto;
+
+    background:#05070c;
+
+    color:white;
+
+}
+
+
+
+
+/* ===========================
+   MAIN AREA
+=========================== */
+
+
+.dashboard-main{
+
+    flex:1;
+
+    padding:35px;
+
+    min-height:100vh;
+
+    overflow:visible;
+
+}
+
+
+
+
+/* ===========================
+   TOP BAR
+=========================== */
+
+
+.top-bar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:40px;
+
+}
+
+
+
+.top-bar h1{
+
+    font-size:38px;
+
+    color:#5ca9ff;
+
+    letter-spacing:1px;
+
+    text-shadow:
+
+    0 0 20px rgba(80,160,255,.5);
+
+}
+
+
+
+.top-bar p{
+
+    margin-top:8px;
+
+    color:#9aa6bd;
+
+}
+
+
+
+
+
+/* ===========================
+   LIVE STATUS
+=========================== */
+
+
+.live-status{
+
+    padding:15px 25px;
+
+    border-radius:15px;
+
+
+    background:
+
+    rgba(0,255,100,.12);
+
+
+    border:
+
+    1px solid rgba(0,255,100,.3);
+
+
+    color:#65ff9c;
+
+
+    box-shadow:
+
+    0 0 20px rgba(0,255,100,.2);
+
+
+    animation:pulse 2s infinite;
+
+}
+
+
+
+@keyframes pulse{
+
+50%{
+
+opacity:.5;
+
+}
+
+}
+
+
+
+
+/* ===========================
+   CARDS
+=========================== */
+
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:
+
+    repeat(4,1fr);
+
+
+    gap:25px;
+
+    margin-bottom:40px;
+
+}
+
+
+
+
+.card{
+
+    padding:35px;
+
+    border-radius:22px;
+
+
+    background:
+
+    linear-gradient(
+
+    135deg,
+
+    rgba(255,255,255,.12),
+
+    rgba(255,255,255,.04)
+
+    );
+
+
+    backdrop-filter:blur(15px);
+
+
+    border:
+
+    1px solid rgba(255,255,255,.15);
+
+
+    text-align:center;
+
+
+    transition:.4s;
+
+
+    animation:
+
+    cardShow .8s ease;
+
+}
+
+
+
+
+@keyframes cardShow{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+
+
+.card:hover{
+
+    transform:
+
+    translateY(-10px);
+
+
+    box-shadow:
+
+    0 0 35px rgba(80,160,255,.4);
+
+}
+
+
+
+
+.card h2{
+
+    font-size:50px;
+
+    color:#5ca9ff;
+
+
+    text-shadow:
+
+    0 0 20px #0077ff;
+
+}
+
+
+
+.card p{
+
+    margin-top:10px;
+
+    color:#ddd;
+
+}
+
+
+
+
+
+/* ===========================
+   CCTV
+=========================== */
+
+
+.camera-panel{
+
+    margin-top:45px;
+
+}
+
+
+
+
+.camera-panel h2{
+
+    color:#5ca9ff;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+.camera-box{
+
+
+    height:280px;
+
+
+    border-radius:25px;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    text-align:center;
+
+
+    position:relative;
+
+
+    overflow:hidden;
+
+
+    font-size:25px;
+
+
+    line-height:45px;
+
+
+    font-family:monospace;
+
+
+
+    background:
+
+
+    radial-gradient(
+
+    circle,
+
+    #1a2333,
+
+    #020617
+
+    );
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.2);
+
+
+
+    box-shadow:
+
+    inset 0 0 60px black;
+
+
+}
+
+
+
+
+.camera-box::before{
+
+
+    content:"";
+
+
+    position:absolute;
+
+
+    width:100%;
+
+
+    height:3px;
+
+
+    background:#00aaff;
+
+
+    top:0;
+
+
+    animation:scan 3s linear infinite;
+
+
+}
+
+
+
+
+@keyframes scan{
+
+
+from{
+
+top:0;
+
+}
+
+
+to{
+
+top:100%;
+
+}
+
+
+}
+
+
+
+
+
+/* ===========================
+   CEMETERY MAP
+=========================== */
+
+
+.cemetery-container{
+
+
+    margin-top:45px;
+
+
+    padding:30px;
+
+
+    border-radius:25px;
+
+
+
+    background:
+
+    rgba(255,255,255,.06);
+
+
+
+    border:
+
+    1px solid rgba(255,255,255,.15);
+
+
+
+    backdrop-filter:blur(15px);
+
+
+
+    margin-bottom:50px;
+
+
+}
+
+
+
+.cemetery-container h2{
+
+
+    color:#5ca9ff;
+
+
+}
+
+
+
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+
+@media(max-width:1200px){
+
+
+.cards{
+
+grid-template-columns:
+
+repeat(2,1fr);
+
+}
+
+
+}
+
+
+
+
+@media(max-width:700px){
+
+
+.dashboard-layout{
+
+display:block;
+
+}
+
+
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+
+
+.dashboard-main{
+
+padding:20px;
+
+}
+
+
+}

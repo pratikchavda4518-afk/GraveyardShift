@@ -1,0 +1,184 @@
+.staff-page{
+
+    padding:30px;
+
+    color:white;
+
+    min-height:100vh;
+
+    background:#050816;
+
+}
+
+
+
+.staff-header{
+
+    margin-bottom:30px;
+
+}
+
+
+.staff-header h1{
+
+    font-size:32px;
+
+    margin-bottom:8px;
+
+}
+
+
+
+.staff-header p{
+
+    color:#94a3b8;
+
+}
+
+
+
+
+.staff-form{
+
+    background:rgba(255,255,255,0.08);
+
+    padding:25px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:30px;
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+
+.staff-form input,
+.staff-form select{
+
+
+    padding:12px 15px;
+
+    border-radius:10px;
+
+    border:none;
+
+    outline:none;
+
+    background:#111827;
+
+    color:white;
+
+    width:180px;
+
+}
+
+
+
+.staff-form button{
+
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#22c55e;
+
+    color:white;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+}
+
+
+
+.staff-form button:hover{
+
+    transform:scale(1.05);
+
+}
+
+
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:rgba(255,255,255,0.05);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+
+
+th{
+
+    padding:15px;
+
+    background:#111827;
+
+    text-align:left;
+
+}
+
+
+
+td{
+
+    padding:15px;
+
+    border-bottom:1px solid rgba(255,255,255,0.1);
+
+}
+
+
+
+tr:hover{
+
+    background:rgba(255,255,255,0.08);
+
+}
+
+
+
+.delete-btn{
+
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 15px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+}
+
+
+
+.delete-btn:hover{
+
+    background:#dc2626;
+
+}

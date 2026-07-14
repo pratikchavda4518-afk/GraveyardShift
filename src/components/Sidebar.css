@@ -1,0 +1,376 @@
+/* ===========================
+   SIDEBAR MAIN
+=========================== */
+
+.sidebar{
+
+    width:270px;
+
+    height:100vh;
+
+    position:sticky;
+
+    top:0;
+
+    flex-shrink:0;
+
+
+    padding:30px 20px;
+
+
+    color:white;
+
+
+    background:
+
+    linear-gradient(
+
+    180deg,
+
+    rgba(15,20,35,.95),
+
+    rgba(3,7,18,.95)
+
+    );
+
+
+    backdrop-filter:blur(18px);
+
+
+
+    border-right:
+
+    1px solid rgba(255,255,255,.15);
+
+
+
+    box-shadow:
+
+    10px 0 40px rgba(0,0,0,.5);
+
+
+}
+
+
+
+/* ===========================
+   LOGO AREA
+=========================== */
+
+
+.side-logo{
+
+
+    text-align:center;
+
+
+    margin-bottom:45px;
+
+
+}
+
+
+
+.side-logo::first-line{
+
+
+    font-size:50px;
+
+
+}
+
+
+
+.side-logo h2{
+
+
+    margin-top:10px;
+
+
+    font-size:22px;
+
+
+    letter-spacing:1px;
+
+
+    color:#5ca9ff;
+
+
+
+    text-shadow:
+
+
+    0 0 15px rgba(80,160,255,.7);
+
+
+}
+
+
+
+
+
+/* ===========================
+   MENU
+=========================== */
+
+
+.sidebar ul{
+
+
+    list-style:none;
+
+
+    padding:0;
+
+
+}
+
+
+
+
+
+.sidebar li{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:12px;
+
+
+    padding:15px 18px;
+
+
+    margin-bottom:12px;
+
+
+
+    border-radius:14px;
+
+
+    cursor:pointer;
+
+
+
+    color:#c8d2e5;
+
+
+    font-size:16px;
+
+
+    letter-spacing:.5px;
+
+
+
+    transition:.35s;
+
+
+    border:
+
+    1px solid transparent;
+
+
+}
+
+
+
+
+.sidebar li:hover{
+
+
+    transform:
+
+    translateX(8px);
+
+
+
+    color:white;
+
+
+
+    background:
+
+
+    rgba(80,160,255,.15);
+
+
+
+    border-color:
+
+
+    rgba(80,160,255,.3);
+
+
+
+    box-shadow:
+
+
+    0 0 20px rgba(80,160,255,.25);
+
+
+
+}
+
+
+
+
+
+/* ACTIVE MENU */
+
+
+.sidebar .active{
+
+
+    color:white;
+
+
+
+    background:
+
+
+    linear-gradient(
+
+    135deg,
+
+    rgba(0,140,255,.35),
+
+    rgba(0,60,255,.15)
+
+    );
+
+
+
+    border:
+
+
+    1px solid rgba(80,160,255,.5);
+
+
+
+    box-shadow:
+
+
+    0 0 25px rgba(0,140,255,.35);
+
+
+}
+
+
+
+
+
+/* ===========================
+   SECURITY STATUS
+=========================== */
+
+
+.security-box{
+
+
+    position:absolute;
+
+
+    bottom:30px;
+
+
+    left:20px;
+
+
+    right:20px;
+
+
+
+    padding:15px;
+
+
+
+    border-radius:15px;
+
+
+
+    text-align:center;
+
+
+    font-size:14px;
+
+
+    letter-spacing:1px;
+
+
+
+
+    color:#65ff9c;
+
+
+
+    background:
+
+
+    rgba(0,255,100,.12);
+
+
+
+    border:
+
+
+    1px solid rgba(0,255,100,.3);
+
+
+
+    box-shadow:
+
+
+    0 0 20px rgba(0,255,100,.15);
+
+
+
+    animation:
+
+    statusGlow 2s infinite;
+
+
+}
+
+
+
+
+@keyframes statusGlow{
+
+
+50%{
+
+
+box-shadow:
+
+0 0 35px rgba(0,255,100,.45);
+
+
+}
+
+
+}
+
+
+
+
+/* ===========================
+   SCROLL SUPPORT
+=========================== */
+
+
+@media(max-height:700px){
+
+
+.sidebar{
+
+
+overflow-y:auto;
+
+
+}
+
+
+}
