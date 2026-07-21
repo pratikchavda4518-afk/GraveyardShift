@@ -9,7 +9,7 @@ CORS(
     app,
     resources={
         r"/*":{
-            "origins":"http://localhost:5173",
+            "origins":"*",
             "methods":["GET","POST","PUT","DELETE","OPTIONS"],
             "allow_headers":["Content-Type"]
         }

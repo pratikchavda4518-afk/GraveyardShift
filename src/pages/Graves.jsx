@@ -3,7 +3,7 @@ import "./Graves.css";
 
 function Graves() {
 
-const API="http://127.0.0.1:5000/graves";
+axios.get("https://graveyardshift.onrender.com/graves")
 
 const [graves,setGraves]=useState([]);
 
